@@ -1,0 +1,29 @@
+PRI NA COZINHA — VERSÃO REDESENHADA
+
+COMO ABRIR
+1. Extraia a pasta do arquivo ZIP.
+2. Abra a pasta Pri_na_Cozinha_Profissional.
+3. Dê dois cliques em index.html ou abra-o pelo navegador.
+
+PÁGINAS
+- index.html: página inicial, pesquisa, filtros, favoritos e receitas.
+- sobre.html: história do projeto.
+- vlogs.html: atalhos para encontrar vídeos de culinária no YouTube.
+- formulario.html: formulário demonstrativo de contato.
+- style.css: identidade visual e responsividade.
+- script.js: receitas e funcionalidades.
+
+FUNCIONALIDADES
+- Pesquisa instantânea de receitas.
+- Filtro por receitas doces, salgadas e favoritas.
+- Favoritos salvos no navegador (localStorage).
+- Janela de detalhes com ingredientes e preparo.
+- Impressão de receita.
+- Menu adaptado para celular.
+- Formulário com validação e confirmação visual.
+
+IMPORTANTE SOBRE O FORMULÁRIO
+O formulário é funcional como demonstração no navegador, mas não envia e-mail nem armazena mensagens em um servidor. Para receber mensagens reais, conecte um serviço de formulários ou backend.
+
+CORES
+Verde e laranja em destaque, combinados com creme, pêssego e tons pastel.
